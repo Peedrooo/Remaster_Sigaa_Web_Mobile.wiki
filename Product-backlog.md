@@ -18,13 +18,14 @@
 ## Sprint 2 (06/07/2022 - 14/07/2022)
 
 * Avaliação e documentação de produto existente
+* Estudo de interação do usuário com o site
+  * Formulário curto e efetivo
 * Levantamento de reformulações necessárias
 
 ## Sprint 3 (16/07/2022 - 23/07/2022)
 
-* Estudo de interação do usuário com o site
-  * Formulário curto e efetivo
 * Idealização das necessidades dos usuários
+* Desenvolvimento de prototipo de baixa finalidade
 
 ## Sprint 4 (24/07/2022 - 31/07/2022)
 
@@ -83,64 +84,64 @@
 
 ### Na tela Inicial
 
-    [ ] - Reformulação dos ícones
-    [ ] - Reestruturação da pagina, trazendo funções escondidas no backlog, para a visualização do usuário.
-    [ ] = Ambiente mais acessivel e auto explicativo/intuitivo.
+* [ ] - Reformulação dos ícones
+* [ ] - Reestruturação da pagina, trazendo funções escondidas no backlog, para a visualização do usuário.
+* [ ] = Ambiente mais acessivel e auto explicativo/intuitivo.
 
 ### Na tela de Calendário Acadêmico
 
-    [ ] - Atualização dos links.
-    [ ] - Melhora da usabilidade com o usuário.
+* [ ] - Atualização dos links.
+* [ ] - Melhora da usabilidade com o usuário.
 
 ### Na tela de Cursos
 
 #### Graduação
 
-        [ ] - Tela interativa.
-        [ ] - Redirecionar ao site do matricula web que ja apresenta uma usabilidade e qualidade melhor do que a apresentada
-        [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
+* [ ] - Tela interativa.
+* [ ] - Redirecionar ao site do matricula web que ja apresenta uma usabilidade e qualidade melhor do que a apresentada
+* [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
 
 #### Stricto Sensu
 
-        [ ] - Tela interativa.
-        [ ] - Redirecionar ao site do matricula web que ja apresenta uma usabilidade e qualidade melhor do que a apresentada
-        [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
+* [ ] - Tela interativa.
+* [ ] - Redirecionar ao site do matricula web que ja apresenta uma usabilidade e qualidade melhor do que a apresentada
+* [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
 
 #### Lato Sensu
 
-        [ ] - Tela interativa.
-        [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
+* [ ] - Tela interativa.
+* [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
 
 #### Técnico
 
-        [ ] - Tela interativa.
-        [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
+* [ ] - Tela interativa.
+* [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
 
 ### Na tela Componentes Curriculares
 
-        [ ] - Botões interativos
+* [ ] - Botões interativos
 
 #### Formação Complementar
 
-        [ ] - Tela interativa.
-        [ ] - Redirecionar ao site do matricula web que ja apresenta uma usabilidade e qualidade melhor do que a apresentada
-        [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
+* [ ] - Tela interativa.
+* [ ] - Redirecionar ao site do matricula web que ja apresenta uma usabilidade e qualidade melhor do que a apresentada
+* [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
 
 #### Graduação
 
-        [ ] - Tela interativa.
-        [ ] - Redirecionar ao site do matricula web que ja apresenta uma usabilidade e qualidade melhor do que a apresentada
-        [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
+* [ ] - Tela interativa.
+* [ ] - Redirecionar ao site do matricula web que ja apresenta uma usabilidade e qualidade melhor do que a apresentada
+* [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
 
 #### Lato Sensu - Especialização
 
-        [ ] - Tela interativa.
-        [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
+* [ ] - Tela interativa.
+* [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
 
 #### Lato Sensu - Residência
 
-        [ ] - Tela interativa.
-        [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
+* [ ] - Tela interativa.
+* [ ] - Tornar a interface mais explicativo para os usuários que utilizam o sistema
 
 #### Stricto Sensu
 
