@@ -12,6 +12,6 @@
 | 10 | Formulação da implementação das paginas e definição de todos tópicos que precisam ser incrementados/ melhoras  |
 | 11 | Reformulação das paginas de login, home e derivadas |
 | 12 | Reformulação de algumas das paginas da área pública, sendo os tópicos: calendário acadêmico, cursos, componentes curriculares, docentes, projetos de pesquisa |
-| 13 | Reformulação de algumas das paginas da área pública, sendo os tópicos: Projetos de extensão, processos seletivos, consultar acervo, autenticação de documentos |
+| 13 | Reformulação de algumas das paginas da área pública, sendo os tópicos: Projetos de extensão, processos seletivos, consultar acervo, autenticação de documentos|
 | 14 | Feriado, Revisão e correção da remasterização |
 | 15 | Apresentação Final |
