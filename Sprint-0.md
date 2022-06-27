@@ -2,7 +2,7 @@
 
 Participantes: André Alves, Pedro Vitor e Luiz Pettengill 
 
-* Escolha do aplicativo (Sigga Mobile)
+* Escolha do aplicativo (Sigaa Mobile)
 * Escolha das farramentas a serem utilizadas
     * Design das apresentações: Canva
     * Organização/Documentação: Github e Github Pages
