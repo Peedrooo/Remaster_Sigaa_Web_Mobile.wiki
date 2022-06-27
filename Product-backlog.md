@@ -80,7 +80,7 @@
 
 ## Sprint 7 (24/08/2022 - 31/08/2022)
 
-## ÁREA PUBLICA
+### ÁREA PUBLICA
 
 ### Na tela Inicial
 
