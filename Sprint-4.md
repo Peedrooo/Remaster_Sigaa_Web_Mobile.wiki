@@ -14,11 +14,18 @@
 - [ ] Realocação de features
 - [ ] Ajuste na diposição de informações de login
 
-### Tela de disposição de turmas
+### Tela de disposição de turmas  "Minhas Turmas"
 
 - [ ] Ajuste na disposição de informações de usuário
 - [ ] Reformulação de exibição de informações
-- [ ] Readesign/Realocação de botões "início", "sair"
+- [ ] Readesign/Realocação de botões "início", "sair" e "Ver todas"
 
-### Tela de 
+### Tela biblioteca
 
+- [ ] Reformulação de ícones e disposição na tela
+- [ ] Readesign/Realocação de botões "início", "sair" e "voltar"
+- [ ] Reestruturação de formulário para consulta de acervo
+
+### Sair
+
+- [ ] Reformolução de confirmação de saída
