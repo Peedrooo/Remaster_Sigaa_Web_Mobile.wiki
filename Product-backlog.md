@@ -12,9 +12,19 @@
 
 ## Sprint 1 (28/06/2022 - 05/07/2022)
 
+* Melhorar o conhecimento da equipe no desenvolvimento utilizando o figma (Cursos, vídeos, tutoriais, etc.).
+* Pesquisas sobre UX/UI visando a criação de interfaces mais agradáveis e intuitivas para o usuário.
+
 ## Sprint 2 (06/07/2022 - 14/07/2022)
 
+* Avaliação e documentação de produto existente
+* Levantamento de reformulações necessárias
+
 ## Sprint 3 (16/07/2022 - 23/07/2022)
+
+* Estudo de interação do usuário com o site
+  * Formulário curto e efetivo
+* Idealização das necessidades dos usuários
 
 ## Sprint 4 (24/07/2022 - 31/07/2022)
 
