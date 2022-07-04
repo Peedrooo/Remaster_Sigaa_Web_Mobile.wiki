@@ -1,17 +1,17 @@
 # Cronograma
 
-| Semana | Atividades |
-| -- | -- |
-| 3 | Escolha de tecnologias, Construção backlog, Construção de slides, Formulação de escopo e início de documentação |
-| 4 | Ponto de controle 1|
-| 5 | Avaliação e documentação de produto existente |
-| 6 | Levantamento de reformulações necessárias |
-| 7 | Ponto de controle 2 |
-| 8 | Estudo da interação do usuário com o site |
-| 9 | Idealização das necessidades dos usuários |
-| 10 | Formulação da implementação das paginas e definição de todos tópicos que precisam ser incrementados/ melhoras  |
-| 11 | Reformulação das paginas de login, home e derivadas |
-| 12 | Reformulação de algumas das paginas da área pública, sendo os tópicos: calendário acadêmico, cursos, componentes curriculares, docentes, projetos de pesquisa |
-| 13 | Reformulação de algumas das paginas da área pública, sendo os tópicos: Projetos de extensão, processos seletivos, consultar acervo, autenticação de documentos|
-| 14 | Feriado, Revisão e correção da remasterização |
-| 15 | Apresentação Final |
+| Data | Semana | Atividades |
+| -- | -- | -- |
+| 22/Jun | 3 | Escolha de tecnologias, Construção backlog, Construção de slides, início de documentação |
+| 27/Jun | 4 | Ponto de controle 1|
+| 04/Jul | 5 | Avaliação e documentação de produto existente, Estudo de stacks, Criação de protótipo de média fidelidade
+| 11/Jul | 6 | Levantamento de reformulações necessárias, Avaliação de interação com usuário ( Criação de protótipo de média fidelidade, elaboração de formulário ) 
+| 18/Jul | 7 | Ponto de controle 2 |
+| 25/Jul | 8 | Estudo da interação do usuário com o site, Idealização das necessidades dos usuários, Debate voltado a reconstrução de design e aplicação de euríticas | 
+| 01/ago | 9 | Construção de protótipo de alta fidelidade aplicando eurísticas |
+| 08/ago | 10 | Entrevistas voltadas para validação de interface, aplicação de correções e melhorias|
+| 15/ago | 11 | Ponto de controle 3 |
+| 22/ago | 12 | Análise de feedback, Reformulação de áreas de acordo com entrevistas e feedback recebido, finalização do protótipo |
+| 29/ago | 13 | Construção e análise de ultimo formulário de interação humano computador |
+| 05/set | 14 | Feriado, Revisão e correção de pequenos detalhes da remasterização |
+| 12/set | 15 | Apresentação Final |
