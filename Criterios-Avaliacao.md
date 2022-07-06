@@ -11,7 +11,7 @@
 ## Como estes critérios são medidos/aferidos durante o projeto?
 
 - Formulários
-  - feedback Explicito por avaliação
+  - Feedback Explicito por avaliação
   - Avaliações genéricas de 0 a 5 de cada eurística
   - Avaliação geral do programa de 0 a 10 -> NPS (Net Promoter Score)
   - Comentário ao final
@@ -19,3 +19,4 @@
 - Entrevistas
   - Teste de interação
   - Coleta de feedback
+  - Avaliação geral oral
