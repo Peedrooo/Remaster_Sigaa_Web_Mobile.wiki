@@ -1,6 +1,6 @@
 # Criterios de avaliação
 
-## Quais critérios de avaliação sua equpe pretende usar no projeto
+## Quais critérios de avaliação sua equpe pretende usar no projeto ?
 
 1. Visibilidade de status do sistema (heuristica 1)
 2. Consistência e padronização (heuristica 4)
