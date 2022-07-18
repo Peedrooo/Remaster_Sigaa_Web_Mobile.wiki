@@ -1,5 +1,3 @@
-# Cronograma
-
 | Data | Semana | Atividades |
 | -- | -- | -- |
 | 22/Jun | 3 | Escolha de tecnologias, Construção backlog, Construção de slides, início de documentação |
