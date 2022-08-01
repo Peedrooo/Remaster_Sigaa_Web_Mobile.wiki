@@ -1,5 +1,3 @@
-# Qualidade de uso
-
 ## Comunicabilidade
 
     - Rotulação de todos os elementos
